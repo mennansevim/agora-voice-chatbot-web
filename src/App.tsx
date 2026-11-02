@@ -37,9 +37,9 @@ const AdminPanel = lazy(() => import('./Admin'));
 const KvkkPage = lazy(() => import('./Kvkk'));
 const FestivalPlanner = lazy(() => import('./FestivalPlanner'));
 
-// Başvuru dönemi kapalı. Yeni dönem açıldığında `true` yapılması yeterli:
-// hero'daki başvuru butonu ve girişteki başvuru popup'ı yeniden görünür olur.
-const APPLICATIONS_OPEN: boolean = false;
+// Başvuru dönemi açık. Dönem kapandığında `false` yapılması yeterli:
+// hero'daki başvuru butonu ve girişteki başvuru popup'ı gizlenir.
+const APPLICATIONS_OPEN: boolean = true;
 
 // Konser takvimi şimdilik gizli. Takvim kesinleştiğinde `true` yapılır.
 const SHOW_CONCERT_CALENDAR: boolean = false;
@@ -48,7 +48,7 @@ const SHOW_CONCERT_CALENDAR: boolean = false;
 // asistan kartı, menü etiketi, SSS ve başvuru popup'ındaki asistan butonları geri gelir.
 const SHOW_AI_ASSISTANT: boolean = false;
 
-const APPLY_FORM_URL = 'https://forms.gle/Qgw4xp9jMte7y94h7';
+const APPLY_FORM_URL = 'https://forms.gle/uDChD24EeBuX7PXm8';
 const CHATBOT_URL = 'https://chat.agoravoice.com.tr/chat/7d0SRt4Z3zhUQh8o?theme=dark';
 const CONTACT_EMAIL = 'agoravoiceschoir@gmail.com';
 
