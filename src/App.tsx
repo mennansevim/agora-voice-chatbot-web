@@ -37,9 +37,9 @@ const AdminPanel = lazy(() => import('./Admin'));
 const KvkkPage = lazy(() => import('./Kvkk'));
 const FestivalPlanner = lazy(() => import('./FestivalPlanner'));
 
-// Başvuru dönemi açık. Dönem kapandığında `false` yapılması yeterli:
-// hero'daki başvuru butonu ve girişteki başvuru popup'ı gizlenir.
-const APPLICATIONS_OPEN: boolean = true;
+// Başvuru dönemi kapalı. Yeni dönem açıldığında `true` yapılması yeterli:
+// hero'daki başvuru butonu ve girişteki başvuru popup'ı yeniden görünür olur.
+const APPLICATIONS_OPEN: boolean = false;
 
 // Konser takvimi şimdilik gizli. Takvim kesinleştiğinde `true` yapılır.
 const SHOW_CONCERT_CALENDAR: boolean = false;

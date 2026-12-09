@@ -46,24 +46,12 @@ export const STOPS: Stop[] = [
     ],
     image: '/journey/aziz-vukolos-2026.jpg',
     focus: 'center 45%',
-    credits: [
-      { role: 'Eser', name: 'İzmir’in Kavakları' },
-      { role: 'Şef', name: 'Özlem Varışlı Atçeken' },
-      { role: 'Düzenleme', name: 'Rıza Atçeken' },
-      { role: 'Zeybek', name: 'Engin Yümlü (Tenor)' },
-    ],
     en: {
       date: 'May 2026',
       title: 'Church of St. Voukolos',
       text: [
         'As Agora Voice, we said “hello” in the enchanting atmosphere of the Church of St. Voukolos, which carries the spirit of Izmir. Hearing our voices echo in this historic venue, home to so many voices for centuries, was an indescribable source of pride.',
         'Endless thanks to everyone who joined us at our first concert and shared our excitement with their applause. This is only the beginning — we hope to meet again with many more songs, in many more places! ✨',
-      ],
-      credits: [
-        { role: 'Work', name: 'İzmir’in Kavakları' },
-        { role: 'Conductor', name: 'Özlem Varışlı Atçeken' },
-        { role: 'Arrangement', name: 'Rıza Atçeken' },
-        { role: 'Zeybek', name: 'Engin Yümlü (Tenor)' },
       ],
     },
   },
