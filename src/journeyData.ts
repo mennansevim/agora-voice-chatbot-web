@@ -66,13 +66,6 @@ export const STOPS: Stop[] = [
     image: '/journey/izmir-aassm-2026.jpg',
     focus: 'center 65%',
     awards: ['Müzikalite ve Müzikal Dinamiklerde Başarı Ödülü'],
-    program: [
-      'Signore Delle Cime — Giuseppe De Marzi',
-      'Quizas Quizas Quizas — Osvaldo Farrés (düz. Jose L. Blasco)',
-      'Pirlere Niyaz Ederiz — düz. Rıza Atçeken',
-      'Let It Be — John Lennon / Paul McCartney (düz. Jose L. Blasco Diez)',
-      'Siyahamba — Güney Afrika özgürlük şarkısı',
-    ],
     en: {
       date: 'May 2026',
       title: 'Izmir International Polyphonic Choirs Festival',
@@ -82,13 +75,6 @@ export const STOPS: Stop[] = [
         'All the works we performed will soon be on our YouTube channel. Stay tuned!',
       ],
       awards: ['Award for Achievement in Musicality and Musical Dynamics'],
-      program: [
-        'Signore Delle Cime — Giuseppe De Marzi',
-        'Quizas Quizas Quizas — Osvaldo Farrés (arr. Jose L. Blasco)',
-        'Pirlere Niyaz Ederiz — arr. Rıza Atçeken',
-        'Let It Be — John Lennon / Paul McCartney (arr. Jose L. Blasco Diez)',
-        'Siyahamba — South African freedom song',
-      ],
     },
   },
   {
